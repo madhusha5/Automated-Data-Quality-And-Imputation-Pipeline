@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+**/__pycache__/
+.pytest_cache/
+*.pyc
+*.py[cod]
+.DS_Store
+*.csv
+!tests/fixtures/*.csv
+artifacts/*.joblib
